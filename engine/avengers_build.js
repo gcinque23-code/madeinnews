@@ -39,8 +39,9 @@ const V=["Vuoi vedere Avengers: Doomsday ma non hai visto tutti i film Marvel? N
 const SCN=[
 {cam:"0,1.0,0,0",
  html:S(bg+`${pop('@Avengers',hl(420,840,'AVENGERS: DOOMSDAY',62,RED,'#fff'))}${pop('@tutti',hand(540,640,'non hai visto tutti i Marvel?',52,RED))}
- ${pop('@servono',`<g>${[...Array(12)].map((_,k)=>`<g transform="translate(${180+(k%6)*144},${880+Math.floor(k/6)*230}) scale(0.42)"><g filter="url(#wob)" ${W}><rect x="-120" y="-170" width="240" height="340" rx="14" fill="${['#e63946','#3a86ff','#2b2d42','#7bd389','#8e5aa8','#e9a23b'][k%6]}"/></g></g>`).join('')}</g>`)}
- <g data-pop="@trenta,0.3" ${C}><path d="M140 820 L940 1380 M940 820 L140 1380" stroke="${RED}" stroke-width="30" stroke-linecap="round" filter="url(#wob)"/></g>
+ ${[...Array(12)].map((_,k)=>`<g data-drop="${(0.05+k*0.07).toFixed(2)},0.45,-900"><g transform="translate(${180+(k%6)*144},${880+Math.floor(k/6)*230}) scale(0.42) rotate(${(k%3-1)*6})"><g filter="url(#wob)" ${W}><rect x="-120" y="-170" width="240" height="340" rx="14" fill="${['#e63946','#3a86ff','#2b2d42','#7bd389','#8e5aa8','#e9a23b'][k%6]}"/></g><text x="0" y="40" text-anchor="middle" ${F('Luckiest Guy')} font-size="110" fill="#fff" stroke="${INK}" stroke-width="8" paint-order="stroke">?</text></g></g>`).join('')}
+ <g data-off="@sei">${pop(0.9,tagAt(540,1440,420,'30 FILM?!',80,RED,'#fff'))}</g>
+ <g data-pop="@servono,0.3" ${C}><path d="M140 820 L940 1380 M940 820 L140 1380" stroke="${RED}" stroke-width="30" stroke-linecap="round" filter="url(#wob)"/></g>
  ${pop('@sei',tagAt(540,1180,560,'NE BASTANO 6 + 1',60,YEL))}${pop('@Salva',hl(1440,560,'SALVA IL VIDEO',64,RED,'#fff'))}`)},
 {cam:"0,1.0,0,0",
  html:S(bg+`${pop('@Primo',`<g transform="translate(540,470)" filter="url(#wob)" ${W}><circle r="62" fill="${RED}"/><text y="26" text-anchor="middle" ${F('Luckiest Guy')} font-size="80" fill="#fff" stroke="none">1</text></g>`)}
